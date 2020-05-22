@@ -1,0 +1,1 @@
+# Check how wiki work
